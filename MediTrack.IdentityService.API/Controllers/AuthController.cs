@@ -36,6 +36,11 @@ public class AuthController : ControllerBase
         ));
     }
 
+    private static readonly HashSet<string> AllowedRoles = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "paciente", "patient", "Doctor", "TechnicalStaff", "Admin"
+    };
+
     [HttpPost("register")]
     public async Task<IActionResult> Register([FromBody] RegisterRequest request)
     {
@@ -43,12 +48,16 @@ public class AuthController : ControllerBase
         if (existing != null)
             return Conflict(new { message = "El email ya está registrado." });
 
+        var role = request.Rol;
+        if (string.IsNullOrWhiteSpace(role) || !AllowedRoles.Contains(role))
+            role = "paciente";
+
         var user = new User
         {
             Nombre = request.Nombre,
             Email = request.Email,
             PasswordHash = HashPassword(request.Password),
-            Rol = request.Rol,
+            Rol = role,
             Institucion = request.Institucion,
             CreatedAt = DateTime.UtcNow
         };
