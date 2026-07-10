@@ -3,6 +3,7 @@ using MediTrack.IdentityService.API.Domain.Model;
 using MediTrack.IdentityService.API.Infrastructure.Persistence.EFC.Configuration;
 using MediTrack.IdentityService.API.Infrastructure.Persistence.EFC.Repositories;
 using MediTrack.IdentityService.API.Infrastructure.Security;
+using MediTrack.IdentityService.API.Infrastructure.Storage;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -46,6 +47,7 @@ builder.Services.AddAuthorization();
 // Dependency Injection
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddSingleton<JwtTokenService>();
+builder.Services.AddSingleton<IProfilePhotoStorage, LocalProfilePhotoStorage>();
 
 var app = builder.Build();
 

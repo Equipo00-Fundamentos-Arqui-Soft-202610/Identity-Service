@@ -14,11 +14,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cdddc633-d73c-49c0-b12b-3aebf20a0dee" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/Controllers/ProfileController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/Controllers/ProfileController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/Program.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/bin/Debug/net8.0/MediTrack.IdentityService.API.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/bin/Debug/net8.0/MediTrack.IdentityService.API.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/bin/Debug/net8.0/MediTrack.IdentityService.API.exe" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/bin/Debug/net8.0/MediTrack.IdentityService.API.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/bin/Debug/net8.0/MediTrack.IdentityService.API.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/bin/Debug/net8.0/MediTrack.IdentityService.API.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.csproj.CoreCompileInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/MediTrack.IdentityService.API.sourcelink.json" afterDir="false" />
@@ -27,6 +30,8 @@
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/refint/MediTrack.IdentityService.API.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/refint/MediTrack.IdentityService.API.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/Debug/net8.0/rjsmrazor.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.API/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MediTrack.IdentityService.sln" beforeDir="false" afterPath="$PROJECT_DIR$/MediTrack.IdentityService.sln" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -97,6 +102,7 @@
       <updated>1783638791053</updated>
       <workItem from="1783638793299" duration="2484000" />
       <workItem from="1783652092764" duration="2180000" />
+      <workItem from="1783683069002" duration="1832000" />
     </task>
     <servers />
   </component>
