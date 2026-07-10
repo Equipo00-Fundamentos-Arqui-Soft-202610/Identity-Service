@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MediTrack.IdentityService.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+269e76586f80ac6cf164934d45c600c28f57c800")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7fcb75450d8b28bb3cffa29ba0cc751e3d23c113")]
 [assembly: System.Reflection.AssemblyProductAttribute("MediTrack.IdentityService.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MediTrack.IdentityService.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
