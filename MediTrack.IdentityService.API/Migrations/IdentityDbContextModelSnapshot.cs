@@ -50,6 +50,14 @@ namespace MediTrack.IdentityService.API.Migrations
                     b.Property<int?>("PatientId")
                         .HasColumnType("int");
 
+                    b.Property<string>("PhoneNumber")
+                        .HasMaxLength(30)
+                        .HasColumnType("varchar(30)");
+
+                    b.Property<string>("ProfilePhotoUrl")
+                        .HasMaxLength(1024)
+                        .HasColumnType("varchar(1024)");
+
                     b.Property<string>("Rol")
                         .IsRequired()
                         .HasMaxLength(50)

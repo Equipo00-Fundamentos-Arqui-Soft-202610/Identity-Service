@@ -1,6 +1,4 @@
 using System.Security.Claims;
-using System.Security.Cryptography;
-using System.Text;
 using MediTrack.IdentityService.API.Domain.Model;
 using MediTrack.IdentityService.API.Infrastructure.Security;
 using MediTrack.IdentityService.API.Interfaces.REST.Resources;
@@ -25,14 +23,14 @@ public class AuthController : ControllerBase
     public async Task<IActionResult> Login([FromBody] LoginRequest request)
     {
         var user = await _userRepository.FindByEmailAsync(request.Email);
-        if (user == null || !VerifyPassword(request.Password, user.PasswordHash))
+        if (user == null || !PasswordHasher.VerifyPassword(request.Password, user.PasswordHash))
             return Unauthorized(new { message = "Credenciales inválidas." });
 
         var token = _jwtTokenService.GenerateToken(user);
 
         return Ok(new AuthResponse(
             token,
-            new UserProfileResource(user.Id, user.Nombre, user.Email, user.Rol, user.Institucion)
+            new UserProfileResource(user.Id, user.Nombre, user.Email, user.Rol, user.Institucion, user.PhoneNumber, user.ProfilePhotoUrl)
         ));
     }
 
@@ -56,7 +54,7 @@ public class AuthController : ControllerBase
         {
             Nombre = request.Nombre,
             Email = request.Email,
-            PasswordHash = HashPassword(request.Password),
+            PasswordHash = PasswordHasher.HashPassword(request.Password),
             Rol = role,
             Institucion = request.Institucion,
             CreatedAt = DateTime.UtcNow
@@ -68,19 +66,7 @@ public class AuthController : ControllerBase
 
         return CreatedAtAction(nameof(Register), new AuthResponse(
             token,
-            new UserProfileResource(user.Id, user.Nombre, user.Email, user.Rol, user.Institucion)
+            new UserProfileResource(user.Id, user.Nombre, user.Email, user.Rol, user.Institucion, user.PhoneNumber, user.ProfilePhotoUrl)
         ));
-    }
-
-    private static string HashPassword(string password)
-    {
-        using var sha256 = SHA256.Create();
-        var bytes = sha256.ComputeHash(Encoding.UTF8.GetBytes(password));
-        return Convert.ToBase64String(bytes);
-    }
-
-    private static bool VerifyPassword(string password, string passwordHash)
-    {
-        return HashPassword(password) == passwordHash;
     }
 }

@@ -21,6 +21,8 @@ public class IdentityDbContext : DbContext
             entity.Property(e => e.PasswordHash).HasMaxLength(512);
             entity.Property(e => e.Rol).HasMaxLength(50);
             entity.Property(e => e.Institucion).HasMaxLength(256);
+            entity.Property(e => e.PhoneNumber).HasMaxLength(30);
+            entity.Property(e => e.ProfilePhotoUrl).HasMaxLength(1024);
         });
     }
 }
